@@ -1,1 +1,1 @@
-Welcome to the hackathon wiki!
+Welcome to the Subutai Blueprint Hackathon Wiki!
