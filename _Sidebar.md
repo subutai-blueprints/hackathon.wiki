@@ -1,10 +1,9 @@
 
-<details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/Uncategorized><b>Uncategorized</b></a></summary>
-   
-   [Legal Notice](https://github.com/subutai-blueprints/hackathon/wiki/Legal-Notice)    
-   [Prizes](https://github.com/subutai-blueprints/hackathon/wiki/Prizes)    
-   [Resources](https://github.com/subutai-blueprints/hackathon/wiki/Resources)    
-</details>
+[**Legal Notice**](https://github.com/subutai-blueprints/hackathon/wiki/Legal-Notice)
+
+[**Prizes**](https://github.com/subutai-blueprints/hackathon/wiki/Prizes)
+
+[**Resources**](https://github.com/subutai-blueprints/hackathon/wiki/Resources)
 
 <details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/FAQ><b>FAQ</b></a></summary>
    
