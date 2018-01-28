@@ -7,3 +7,8 @@ Applications
 ------------
 
 GitHub usernames should be added to existing application recommendations: nice to use the same identity for your PR. A new row can be added to the table to propose a blueprint for an application we may have overlooked. Subutai Ambassadors will review, and apply the PR to approve your registration request. There is no limit to the number of blueprints participants can apply for. 
+
+<!--
+PARENT_PATH: /FAQ
+ORIGIN: github
+-->
