@@ -20,13 +20,17 @@ That all depends on you and others on the platform. Subutai let's people determi
 
 ### Market Value
 
+<p>
+
 People on the platform can keep their peers private or just share them with select people and not even bother renting their resources. When they do rent resources they can create their own prices for these container types or they can just sell them at market value. The market value is determined through a rolling average with the removal of outliers. The market value in GoodWill of these containers on January 28th, 2018 is:
 
 <img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png">
 </img>
+</p>
 
+<!--
 ![Market Value](https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png "Market Value")
-
+-->
 
 Is it a cryptocurrency?
 -----------------------
