@@ -31,7 +31,7 @@ Provisioning occurs the first time an application is installed and subsequently 
 
 <span style="display:block;text-align:center">![Dynamic Match](images/dynamic_match.png)</span>
 
-These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings enable dynamic peer matching for their environments.
+These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings to enable dynamic peer matching for their environments.
 
 ### Blueprint Composition
 
