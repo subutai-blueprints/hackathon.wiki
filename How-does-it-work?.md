@@ -12,3 +12,8 @@ End
 ---
 
 At the close of the hackathon, a panel of Subutai GoodWill Ambassadors review blueprints and award GoodWill for each successfully developed blueprint. Additional bonuses, and Ambassadorships are awarded to those who produce the most blueprints to be approved by Subutai Ambassadors.
+
+<!--
+PARENT_PATH: /FAQ
+ORIGIN: github
+-->
