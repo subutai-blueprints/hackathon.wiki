@@ -24,7 +24,7 @@ People on the platform can keep their peers private or just share them with sele
 
 <div style="text-align:center" markdown="1">
 
-![Market Value](https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png)
+![Market Value](https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png "Market Value")
 
 </div>
 
