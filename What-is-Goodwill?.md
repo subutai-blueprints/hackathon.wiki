@@ -8,7 +8,8 @@ What is it worth?
 
 That all depends on you and others on the platform. Subutai let's people determine the market value of the GoodWill based on what they're willing to trade for it in computer resources. The platform has preset container types (various container resource configurations). Here's the list:
 
-|Container Type|RAM|DISK|CPU|
+| Type | RAM | DISK | CPU |
+| ---- | --- | ---- | --- |
 |TINY|256M|4G|10%|
 |SMALL|512M|10G|25%|
 |MEDIUM|1024M|20G|50%|
