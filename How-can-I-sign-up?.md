@@ -1,5 +1,5 @@
-Do what you do!
----------------
+Use GitHub To Register
+----------------------
 
 We’ve prepared a list of [recommended application blueprints](https://github.com/subutai-blueprints/hackathon). Those who want to participate in the hackathon are welcome to submit pull requests (PR) after editing the [Readme.md](https://github.com/subutai-blueprints/hackathon/blob/master/Readme.md) file hosted in the repository. 
 
