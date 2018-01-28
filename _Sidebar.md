@@ -5,6 +5,11 @@
 
 [**Resources**](https://github.com/subutai-blueprints/hackathon/wiki/Resources)
 
+<details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/Uncategorized><b>Uncategorized</b></a></summary>
+   
+   [What is Goodwill?](https://github.com/subutai-blueprints/hackathon/wiki/What-is-Goodwill%3F)    
+</details>
+
 <details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/FAQ><b>FAQ</b></a></summary>
    
    [How can I sign up?](https://github.com/subutai-blueprints/hackathon/wiki/How-can-I-sign-up%3F)    
