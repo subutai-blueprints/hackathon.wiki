@@ -5,6 +5,6 @@ To help you get started there here are some links to frequently needed documenta
 
 
 <!--
-PARENT_PATH: /
+PARENT_PATH: /Guides
 ORIGIN: github
 -->
