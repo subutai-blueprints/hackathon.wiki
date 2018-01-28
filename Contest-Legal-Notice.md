@@ -3,7 +3,7 @@ Standard Contest Rules
 
 To provide fair and equal chance of winning to all Subutai Blueprint writers, the following are the official rules for all contests run by OptDyn.
 
-**NO PURCHASE NECESSARY. PURCHASE WILL NOT IMPROVE CHANCES OF WINNING.**
+> **NO PURCHASE NECESSARY. PURCHASE WILL NOT IMPROVE CHANCES OF WINNING.**
 
 **ELIGIBILITY**: The Subutai Blueprint Hackathon is open to software developers and system administrators from all over the world. There is no restriction on age, employment, ability, or skill level. Employees of OptDyn, LLC ("Sponsor"), Sponsor Partners and their respective parents, subsidiaries, affiliates, and advertising agencies and members of their immediate family (spouse, parent, sibling or child and their respective spouses, regardless of where they reside) and persons living in the same household of such employees, whether or not related, are not eligible to win but may participate. Void where prohibited by law. The contest portion of the Hackathon is subject to all applicable federal, state, and local laws.
 
