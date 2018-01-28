@@ -68,9 +68,17 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
 }
 ```
 
-The top level JSON object holds attributes for the '__name__' of the environment to be created, and a '__description__' of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment. Pretty boring!
+The top level JSON object holds attributes for the '_name_' of the environment to be created, and a '_description_' of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment. Pretty boring!
 
-Thing start getting interesting in the references to '__containers__', an array of JSON objects. These are hosts that will be added to the P2P environment. The  
+Things start getting interesting in the '_containers_' array of JSON objects. These are references to container templates to use to build container hosts within the P2P environment. The attributes are listed with a brief description in the table below:
+
+| Attribute      | Value Type | Description                                                      |
+| -------------- | ---------- | ---------------------------------------------------------------- | 
+| hostname       | String     | the name of the container host in the environment                |
+| template       | String     | the template to use from the template repository                 |
+| peer-criteria  | String     | reference to the peer selection criteria section                 |
+| size           | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22Goodwill%22%3F#container-sizes)|
+
 
 <!--
 PARENT_PATH: /Guides
