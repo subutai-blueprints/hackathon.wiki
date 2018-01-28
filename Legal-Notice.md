@@ -29,7 +29,7 @@ In the event of a dispute regarding entries received from multiple users having 
 
 **CHOICE OF LAW**: All issues and questions concerning the construction, validity, interpretation and enforceability of these Official Rules, or the rights and obligations of entrant and Sponsor in connection with the contest, shall be governed by, and construed in accordance with, the substantive laws of the State of New York, USA.
 
-SPONSOR: OptDyn, LLC 197 Grand Street, #2S New York, NY 10013.
+**SPONSOR**: OptDyn, LLC 197 Grand Street, #2S New York, NY 10013.
 
 <!--
 PARENT_PATH: /
