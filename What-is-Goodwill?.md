@@ -6,7 +6,22 @@ In short, it is an exchangeable platform asset, or in lay terms a kind of intern
 What is it worth?
 -----------------
 
-That all depends on you and others on the platform. Subutai let's people determine the market value of the GoodWill based on what they're willing to trade for it. 
+That all depends on you and others on the platform. Subutai let's people determine the market value of the GoodWill based on what they're willing to trade for it in computer resources. The platform has preset container types (various container resource configurations). Here's the list:
+
+|Container Type|RAM|DISK|CPU|
+|TINY|256M|4G|10%|
+|SMALL|512M|10G|25%|
+|MEDIUM|1024M|20G|50%|
+|LARGE|2048M|40G|75%|
+|HUGE|4096M|100G|100%|
+
+> The disk and RAM is pretty self explanatory. The CPU is the percentage that the container is allowed to consume with all cores on the machine it runs on.
+
+### Market Value
+
+People on the platform can keep their peers private or just share them with select people and not even bother renting their resources. When they do rent resources they can create their own prices for these container types or they can just sell them at market value. The market value is determined through a rolling average with the removal of outliers. The market value in GoodWill of these containers on January 28th, 2018 is:
+
+![Market Value](https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png)
 
 Is it a cryptocurrency?
 -----------------------
