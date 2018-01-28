@@ -14,7 +14,7 @@ Authoring and Maintaining Blueprints
 
 While enabling users en mass, technically savvy, power users and blueprint maintainers are able to tap into the powerful features of the platform. These advanced features enable the construction of distributed, load balanced, and fault tolerant applications while using best practices to manage complexity.
 
-### Continuous Provisioning Philosophy
+### Continuous Provisioning
 
 Blueprints are generalized instructions on how to provision an application into a P2P cloud environment. They’re general in the sense they know nothing about the exact resources available to an environment and the network topology to make optimal choices. Blueprints just outline the steps needed to erect, update, or maintain an application when given infrastructure.
 
@@ -27,10 +27,50 @@ At application provisioning time, Subutai’s orchestration engine combines envi
 - Security Requirements
 - Peer and Operator Reputation
 
-Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The following screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the Subutai Hub:
+Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The following screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the [Subutai Hub](https://hub.subut.ai):
 
 <span style="display:block;text-align:center">![Dynamic Match](images/dynamic_match.png)</span>
 
+These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings enable dynamic peer matching for their environments.
+
+### Blueprint Composition
+
+Blueprints were designed to be version controlled from the start since they essentially represent [Infrastructure as Code](http://searchitoperations.techtarget.com/definition/Infrastructure-as-Code-IAC). So technically, a blueprint can have anything in it that you can put into a git repository. 
+
+All blueprints **MUST** have a specification file named "__Subutai.json__" in the root of the git repository. This file specifies various parameters that govern how the blueprint is used by the Subutai P2P Platform. The JSON file is pretty simple.
+
+### Example Simple Blueprint
+
+Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint simply creates an environment with a single container application. It can also be used to add that application to an existing environment.  
+
+```json
+{
+  "name": "My-Website",
+  "description": "My static website",
+  "containers": [ {
+      "hostname": "web-server",
+      "template": "apache",
+      "peer-criteria": "HTTP-GROUP",
+      "size": "MEDIUM"
+    }
+  ],
+  "peer-criteria": [ 
+    {
+      "name": "HTTP-GROUP",
+      "max-price": "50",
+      "resource-availability": {
+	    "avg-cpu-load": "50",
+	    "min-free-ram": "128",
+	    "min-free-disk-space": "10"
+	}
+    }
+  ]
+}
+```
+
+The top level JSON object holds attributes for the '__name__' of the environment to be created, and a '__description__' of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment. Pretty boring!
+
+Thing start getting interesting in the references to '__containers__', an array of JSON objects. These are hosts that will be added to the P2P environment. The  
 
 <!--
 PARENT_PATH: /Guides
