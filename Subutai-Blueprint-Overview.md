@@ -57,7 +57,7 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
   "peer-criteria": [ 
     {
       "name": "HTTP-GROUP",
-      "max-price": "50",
+      "max-price": "5",
       "resource-availability": {
 	    "avg-cpu-load": "50",
 	    "min-free-ram": "128",
