@@ -3,8 +3,6 @@
 
 [**Prizes**](https://github.com/subutai-blueprints/hackathon/wiki/Prizes)
 
-[**Resources**](https://github.com/subutai-blueprints/hackathon/wiki/Resources)
-
 <details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/FAQ><b>FAQ</b></a></summary>
    
    [How can I sign up?](https://github.com/subutai-blueprints/hackathon/wiki/How-can-I-sign-up%3F)    
@@ -15,5 +13,10 @@
    [What is the Subutai Horde?](https://github.com/subutai-blueprints/hackathon/wiki/What-is-the-Subutai-Horde%3F)    
    [Who can participate and when?](https://github.com/subutai-blueprints/hackathon/wiki/Who-can-participate-and-when%3F)    
    [Why are blueprints needed?](https://github.com/subutai-blueprints/hackathon/wiki/Why-are-blueprints-needed%3F)    
+</details>
+
+<details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/Guides><b>Guides</b></a></summary>
+   
+   [External Resources](https://github.com/subutai-blueprints/hackathon/wiki/External-Resources)    
 </details>
 
