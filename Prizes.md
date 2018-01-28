@@ -11,7 +11,7 @@ Those who successfully submit blueprints that are accepted get 5,000 Goodwill fo
 The Grand Prize
 ---------------
 
-The producer of the most blueprints gets an additional 5,000 GW for each blueprint accepted. They also become an Ambassador, which gives them the ability to judge future hackathons, and shell out Goodwill to the community. They can make it rain.
+The producer of the most blueprints gets an additional 5,000 GW for each blueprint accepted. They also become an Ambassador, which gives them the ability to judge future hackathons, and shell out Goodwill to the community.
 
 <!--
 PARENT_PATH: /
