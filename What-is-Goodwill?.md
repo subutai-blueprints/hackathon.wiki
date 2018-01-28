@@ -6,7 +6,7 @@ In short, it is an exchangeable platform asset, or in lay terms a kind of intern
 What is it worth?
 -----------------
 
-That all depends on you and others on the platform. Subutai let's people determine the market value of the GoodWill based on what they're willing to trade for it in computer resources. The platform has preset container types (various container resource configurations). Here's the list:
+That all depends on you and others on the platform. Subutai let's people determine the market value of the Goodwill based on what they're willing to trade for it in computer resources. The platform has preset container types (various container resource configurations). Here's the list:
 
 | Type | RAM | DISK | CPU |
 | ---- | --- | ---- | --- |
