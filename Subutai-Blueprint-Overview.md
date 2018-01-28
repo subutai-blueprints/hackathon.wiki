@@ -29,8 +29,7 @@ At application provisioning time, Subutai’s orchestration engine combines envi
 
 Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The following screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the Subutai Hub:
 
-![Dynamic Match](images/dynamic_match.png)
-
+<span style="display:block;text-align:center">![Dynamic Match](images/dynamic_match.png)</span>
 
 
 <!--
