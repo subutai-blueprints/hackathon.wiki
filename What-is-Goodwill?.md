@@ -20,11 +20,9 @@ That all depends on you and others on the platform. Subutai let's people determi
 
 ### Market Value
 
-People on the platform can keep their peers private or just share them with select people and not even bother renting their resources. Others can rent resources for GoodWill
+People on the platform can keep their peers private or just share them with select people and not even bother renting their resources. Others can rent resources for GoodWill. The market value in GoodWill of these containers on January 28th, 2018 is: 
 
-<p> 
-The market value in GoodWill of these containers on January 28th, 2018 is: 
-
+<p>
 <img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png">
 </img>
 </p>
