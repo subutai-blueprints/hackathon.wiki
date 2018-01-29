@@ -228,6 +228,11 @@ You can change the original blueprint and press reload in the GitHub Projects vi
 Uploading Custom Templates
 --------------------------
 
+<p>
+<img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/hub_kurjun_menu.png">
+</img>
+</p>
+
 You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN, called Kurjun. 
 
 > **Kurjun** a Mongol horseman's saddle bag to keep things like flints, small tools, and food.
@@ -239,13 +244,6 @@ Users can clone existing container templates, log in and change them. These live
 
 Using Devops Tools
 ------------------
-
-<p>
-<img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/hub_kurjun_menu.png">
-</img>
-</p>
-
-
 
 _We don't advise using custom templates when using blueprints._ We touched upon this briefly above. This is a bad pattern. It restricts flexibility and extensibility. You really want to use base boxes and install your software instead. This allows the blueprint to be versioned and changed to deal with updates. Once you create a template and upload it that template is now locked into a specific version of the software. There are other disadvantages that go beyond the scope of this document but trust us when we say it's not the best approach.
 
