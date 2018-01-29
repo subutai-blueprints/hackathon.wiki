@@ -106,7 +106,7 @@ Everything pretty much makes sense except perhaps this peer-criteria reference. 
 Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users.
 
 <p>
-<img align="right" height="600" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
+<img align="right" height="400" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
 </img>
 </p>
 
