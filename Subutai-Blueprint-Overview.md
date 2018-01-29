@@ -41,7 +41,7 @@ All blueprints **MUST** have a specification file named "__Subutai.json__" in th
 
 ### A Simple Blueprint
 
-Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint simply installs a static website application with a single container application. It can create a new environment or add the application to an existing environment.
+Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint specifies the most simple application. It installs a web server for a static website with a single container. The blueprint can be used to create a new environment, or add the application (not much of one with its container) to an existing environment:
 
 ```json
 {
