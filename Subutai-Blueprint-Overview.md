@@ -9,8 +9,8 @@ Applications for Everyone
 
 One click cloud application installation is critical. People from all walks of life should be able to launch an application in their own p2p cloud instantly. It should be as easy as installing an iPhone application from the Apple App Store. Bridging this gap between non-technical users and open source products is crucial for the success of open source in the cloud era. Subutai Blueprints make cloud applications easy to install and use for mass consumption.
 
-Authoring and Maintaining Blueprints
-------------------------------------
+Authoring Blueprints
+--------------------
 
 While enabling users en mass, technically savvy, power users and blueprint maintainers are able to tap into the powerful features of the platform. These advanced features enable the construction of distributed, load balanced, and fault tolerant applications while using best practices to manage complexity.
 
@@ -39,36 +39,48 @@ Blueprints were designed to be version controlled from the start since they esse
 
 All blueprints **MUST** have a specification file named "__Subutai.json__" in the root of the git repository. This file specifies various parameters that govern how the blueprint is used by the Subutai P2P Platform. The JSON file is pretty simple.
 
-### Example Simple Blueprint
+### An Simple Blueprint
 
-Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint simply creates an environment with a single container application. It can also be used to add that application to an existing environment.  
+Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint simply installs a static website application with a single container application. It can create a new environment or add the application to an existing environment.
 
 ```json
 {
   "name": "My-Website",
   "description": "My static website",
   "containers": [ {
-      "hostname": "web-server",
+      "hostname": "www",
       "template": "apache",
       "peer-criteria": "HTTP-GROUP",
-      "size": "MEDIUM"
+      "size": "SMALL"
+      "port-mapping": [
+        {
+          "protocol": "http",
+          "domain": "mywebsite.env.subutai.cloud",
+          "internal-port": "80",
+          "external-port": "80"
+        },
+        {
+          "protocol": "tcp",
+          "domain": "mywebsite.env.subutai.cloud",
+          "internal-port": "22",
+          "external-port": "4040"
+        }
+      ]
     }
   ],
   "peer-criteria": [ 
     {
       "name": "HTTP-GROUP",
       "max-price": "5",
-      "resource-availability": {
-	    "avg-cpu-load": "50",
-	    "min-free-ram": "128",
-	    "min-free-disk-space": "10"
-	}
+      "avg-cpu-load": "50",
+      "min-free-ram": "128",
+      "min-free-disk-space": "10"
     }
   ]
 }
 ```
 
-The top level JSON object holds attributes for the '_name_' of the environment to be created, and a '_description_' of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment. Pretty boring!
+The top level JSON object holds attributes for the '_name_' of the environment to be created, and a '_description_' of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment.
 
 Things start getting interesting in the '_containers_' array of JSON objects. These are references to container templates to use to build container hosts within the P2P environment. The attributes are listed with a brief description in the table below:
 
@@ -79,6 +91,23 @@ Things start getting interesting in the '_containers_' array of JSON objects. Th
 | peer-criteria  | String     | reference to the peer selection criteria section                 |
 | size           | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22Goodwill%22%3F#container-sizes)|
 
+The '_port-mapping_' attribute is a an array of port and DNS name mapping settings. Here we're mapping service ports to be exposed by the container: both HTTP and SSH are exposed to the outside world. **NOTE**: all Subutai Containers templates are required to have at least SSH installed and available even if not exposed outside of a [Subutai Environment]().
+
+Everything pretty much makes sense except perhaps this peer-criteria reference. It is a pointer into the next JSON object array of peer selection criteria. As mentioned earlier, these are similar to query parameters used to lookup peers satisfying some constraints. The criteria is used to offer the users of the blueprint an initial list of peers to select from which satisfy the blueprint author's suggested environmental conditions:
+
+| Attribute      | Value Type | Description                                                      |
+| -------------- | ---------- | ---------------------------------------------------------------- | 
+| name           | String     | the name of the peer-criteria to reference it                    |
+| max-price      | Integer    | the maximum price to pay for a container in "Goodwill" per hour  |
+| avg-cpu-load   | Integer    | the maximum cpu load on the peer as a percentage                 |
+| min-free-ram   | Integer    | the minimum RAM (in MB) that **MUST** be available on the peer   |
+| min-free-disk-space | Integer | the minimum free disk (in GB) that **MUST** be available on the peer |
+
+Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users. 
+
+### Blueprint Variables
+
+This is a boring and static example without much flexibility. 
 
 <!--
 PARENT_PATH: /Guides
