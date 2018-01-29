@@ -109,8 +109,10 @@ Using these and other parameters blueprint authors specify some basic environmen
 
 Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. In the upper right hand corner you'll see your avatar. Right click to expose the popup menu to manage your settings. You'll see a '_GitHub Projects_' menu item:
 
-![GitHub Projects](images/github_projects.png)
-
+<p>
+<img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
+</img>
+</p>
 
 ### Blueprint Variables
 
