@@ -32,7 +32,7 @@ At application provisioning time, Subutai’s orchestration engine combines envi
 - Security Requirements
 - Peer and Operator Reputation
 
-Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The following screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the [Subutai Hub](https://hub.subut.ai):
+Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the [Subutai Hub](https://hub.subut.ai).
 
 These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings to enable dynamic peer matching for their environments.
 
@@ -127,9 +127,17 @@ Press it to authorize you GitHub account. You should then see all with a Subutai
 
 From here, an environment can be built with the blueprint or used to install it into an existing environment with the '_Build_' button. The blueprint can be displayed using the '_View_' button. If changes are made to the git repository the blueprint can be reloaded. When building a reload is automatically performed to make sure the freshest blueprint in the repository branch is used.
 
-### Blueprint Variables
+### Using Variables
 
-This is a boring and static example without much flexibility. 
+This is a boring and static blueprint without much flexibility. It is not very feasible is it? 
+
+- What if you want users to pick their own domains?
+- What about setting the environment name?
+- Can users pick their own ports to expose their application services?
+
+These are all very valid questions and can be addressed through the use of variables. Blueprint authors can define variables to parameterize all aspects of the application. 
+
+### Ansible Playbooks
 
 <!--
 PARENT_PATH: /Guides
