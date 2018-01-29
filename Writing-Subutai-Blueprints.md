@@ -240,6 +240,13 @@ Users can clone existing container templates, log in and change them. These live
 Using Devops Tools
 ------------------
 
+<p>
+<img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/hub_kurjun_menu.png">
+</img>
+</p>
+
+
+
 _We don't advise using custom templates when using blueprints._ We touched upon this briefly above. This is a bad pattern. It restricts flexibility and extensibility. You really want to use base boxes and install your software instead. This allows the blueprint to be versioned and changed to deal with updates. Once you create a template and upload it that template is now locked into a specific version of the software. There are other disadvantages that go beyond the scope of this document but trust us when we say it's not the best approach.
 
 So ok, don't use custom templates. Then how do I automate installation steps and other configuration changes involved with the installation on these containers? The answer is to use more sophisticated devops tools designed specifically for this purpose.
