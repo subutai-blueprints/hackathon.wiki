@@ -52,6 +52,8 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
 {
   "name": "My-Website",
   "description": "My static website",
+  "version": "1.0.0",
+  "author": "https://github.com/akarasulu",
   "containers": [ {
       "hostname": "www",
       "template": "apache",
@@ -85,18 +87,22 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
 }
 ```
 
-The top level JSON object holds attributes for the '_name_' of the environment to be created, and a '_description_' of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment.
+The top level JSON object holds attributes for the `name` of the environment to be created, and a `description` of the new environment. Incidentally, these fields are ignored when adding the application to an existing environment.
 
-Things start getting interesting in the '_containers_' array of JSON objects. These are references to container templates to use to build container hosts within the P2P environment. The attributes are listed with a brief description in the table below:
+The `version` and `author` attributes are pretty self explanatory.
+
+Things start to get interesting in the `containers` array of JSON objects. These are references to container templates to use to build container hosts within the P2P environment. The attributes are listed with a brief description in the table below:
 
 | Attribute      | Value Type | Description                                                      |
 | -------------- | ---------- | ---------------------------------------------------------------- | 
-| hostname       | String     | the name of the container host in the environment                |
-| template       | String     | the template to use from the template repository                 |
-| peer-criteria  | String     | reference to the peer selection criteria section                 |
-| size           | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22Goodwill%22%3F#container-sizes)|
+| `hostname`     | String     | the name of the container host in the environment                |
+| `template`     | String     | the template to use from the template repository                 |
+| `peer-criteria`| String     | reference to the peer selection criteria section                 |
+| `size`         | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22Goodwill%22%3F#container-sizes)|
 
-The '_port-mapping_' attribute is a an array of port and DNS name mapping settings. Here we're mapping service ports to be exposed by the container: both HTTP and SSH are exposed to the outside world. **NOTE**: all Subutai Containers templates are required to have at least SSH installed and available even if not exposed outside of a [Subutai Environment]().
+The `port-mapping` attribute is a an array of port and DNS name mapping settings. Here we're mapping service ports to be exposed by the container: both HTTP and SSH are exposed to the outside world. 
+
+> **NOTE**: all Subutai Containers templates are required to have at least SSH installed and available even if not exposed outside of a [Subutai Environment](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Environment%3F).
 
 Everything pretty much makes sense except perhaps this peer-criteria reference. It is a pointer into the next JSON object array of peer selection criteria. As mentioned earlier, these are similar to query parameters used to lookup peers satisfying some constraints. The criteria is used to offer the users of the blueprint an initial list of peers to select from which satisfy the blueprint author's suggested environmental conditions:
 
@@ -251,12 +257,92 @@ Using Devops Tools
 
 _We don't advise using custom templates when using blueprints._ We touched upon this briefly above. This is a bad pattern. It restricts flexibility and extensibility. You really want to use base boxes and install your software instead. This allows the blueprint to be versioned and changed to deal with updates. Once you create a template and upload it that template is now locked into a specific version of the software. There are other disadvantages that go beyond the scope of this document but trust us when we say it's not the best approach.
 
-So ok, don't use custom templates. Then how do I automate installation steps and other configuration changes involved with the installation on these containers? The answer is to use more sophisticated devops tools designed specifically for this purpose.
+So ok, don't use custom templates. Then how do I automate installation steps and other configuration changes involved with the installation on these containers? The answer is to use more sophisticated devops tools designed specifically for this purpose. Blueprints use Ansible playbooks to enable full application provisioning.
 
 > **COMING IN FUTURE RELEASES:** Presently only Ansible is supported, however we plan to provide additional provisioners in the future: namely all provisioners supported by Vagrant will be supported by Subutai Blueprints.  
 
-Blueprints can use Ansible playbooks to provision applications. The  
+With Ansible and it's playbooks you can automatically provision and re-provision applications to achieve the Nirvana of continuous provisioning to always maintain an application's desired state. With one or more playbooks, shell scripts etc, you can do virtually anything you want to configure and build up the application. Here's how we can modify our blueprint and have it use a playbook inside the repository, which of course is all version controlled:
 
+```json
+  "name": "${environmentName}",
+  "description": "My static website",
+  "containers": [ {
+      "hostname": "${webContainerName}",
+      "template": "apache",
+      "peer-criteria": "HTTP-GROUP",
+      "size": "${webContainerSize}",
+      "port-mapping": [
+        {
+          "protocol": "http",
+          "domain": "${domainName}",
+          "internal-port": "80",
+          "external-port": "80"
+        },
+        {
+          "protocol": "tcp",
+          "domain": "${domainName}",
+          "internal-port": "22",
+          "external-port": "4040"
+        }
+      ]
+    }
+  ],
+  "peer-criteria": [ 
+    {
+      "name": "HTTP-GROUP",
+      "max-price": "5",
+      "avg-cpu-load": "50",
+      "min-free-ram": "128",
+      "min-free-disk-space": "10"
+    }
+  ],
+  "user-variables":
+  {
+    "environmentName": {
+      "description": "Enter the environment name",
+      "type": "string",
+      "default": "My-Website",
+      "validation": "[a-zA-Z0-9]+"
+    },
+    "domainName": {
+      "description": "Enter the application domain name",
+      "type": "string",
+      "default": "simpleblueprint-container",
+      "validation": "[a-zA-Z0-9]+"
+    },
+    "webContainerName": {
+      "description": "Enter the container's hostname",
+      "type": "string",
+      "default": "apache",
+      "validation": "[a-zA-Z0-9]+"
+    },
+    "webContainerSize": {
+      "description": "Set the container size to SMALL, MEDIUM, or LARGE",
+      "type": "enum",
+      "default": "SMALL",
+      "validation": "SMALL,MEDIUM,LARGE"
+    }
+  },
+  "configuration": {
+    "source-url": "https://github.com/subutai-blueprints/example-website/archive/master.zip",
+    "ansible-playbook": "setup-site.yml",
+    "arguments": [
+      {
+        "key": "arg1",
+        "value": "arg2"  
+      }
+    ],
+    "groups": [
+      {
+        "name": "web-servers",
+        "hostnames": [
+          "${webContainerName}"
+        ]
+      }
+    ]
+  }
+}
+```
 
 <!--
 PARENT_PATH: /Guides
