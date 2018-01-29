@@ -217,19 +217,36 @@ The `user-variables` attribute is a map containing blueprint variables. The map 
 | default      | String     | the default value                                      |
 | validation   | String     | regex for strings, comma separated enum list, numeric ranges for int and double |
 
-The fields are self explanatory minus the validation mechanism. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions are used, for numbers a numeric range expression is used. Enums just use a comma separated list, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
+The fields are self explanatory perhaps with the exception of the `validation` attribute. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions validators are used to make sure strings conform to the patter. Enums just use a comma separated list of values, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
+
+> **AVAILABLE IN THE NEXT RELEASE** For numbers (int and double types) a numeric range expression will be used for validation checks. 
 
 You can change the original blueprint and press reload in the GitHub Projects view to see your changes. You used the GitHub Projects view above when you authorized your GitHub account. Try building the blueprint to see what happens now. You should see the blueprint wizard prompting for the following variables:
 
-![Blueprint Wizard]()
+![Blueprint Wizard](images/github_loaded.png)
 
-Provisioning with Devops Tools
-------------------------------
+Uploading Custom Templates
+--------------------------
 
-Blueprints are still a bit lame without the ability to change containers. To do that, we need to enable provisioning using more sophisticated tools designed for this purpose. Blueprints can use Ansible playbooks to provision applications. 
+You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN, called Kurjun. 
 
-Creating Templates
+> **Kurjun** a Mongol horseman's saddle bag to keep things like flints, small tools, and food.
+
+Users can clone existing container templates, log in and change them. These live containers can then be promoted and exported to become templates. They can then be pushed to the repository to be shared with others or made accessible to only your environments. You can control the privacy level of the template. There are two ways in which you can do this: through the UI console of a peer, or on the command line inside the peer. These external guides document the steps needed:
+
+- [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI)
+- [Create Templates from Console](https://github.com/subutai-io/base/wiki/Create-Templates-from-Console) 
+
+Using Devops Tools
 ------------------
+
+_We don't advise using custom templates when using blueprints._ We touched upon this briefly above. This is a bad pattern. It restricts flexibility and extensibility. You really want to use base boxes and install your software instead. This allows the blueprint to be versioned and changed to deal with updates. Once you create a template and upload it that template is now locked into a specific version of the software. There are other disadvantages that go beyond the scope of this document but trust us when we say it's not the best approach.
+
+So ok, don't use custom templates. Then how do I automate installation steps and other configuration changes involved with the installation on these containers? The answer is to use more sophisticated devops tools designed specifically for this purpose.
+
+> **COMING IN FUTURE RELEASES:** Presently only Ansible is supported, however we plan to provide additional provisioners in the future: namely all provisioners supported by Vagrant will be supported by Subutai Blueprints.  
+
+Blueprints can use Ansible playbooks to provision applications. The  
 
 
 <!--
