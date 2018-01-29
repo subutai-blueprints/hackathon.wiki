@@ -233,7 +233,7 @@ Uploading Custom Templates
 </img>
 </p>
 
-You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN, called Kurjun. 
+You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN, called Kurjun. See how to get to the Hub's CDN interface to the right.
 
 > **Kurjun** a Mongol horseman's saddle bag to keep things like flints, small tools, and food.
 
@@ -241,6 +241,10 @@ Users can clone existing container templates, log in and change them. These live
 
 - [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI)
 - [Create Templates from Console](https://github.com/subutai-io/base/wiki/Create-Templates-from-Console) 
+
+Below is the Hub's Kurjun CDN interface where you can also upload your templates and manage them. Notice there are there areas one of which is the APT repository interface. You can upload software packages there to make them automatically available through `apt-get`.
+
+![Hub's Kurjun CDN Interface](hub_kurjun.png)
 
 Using Devops Tools
 ------------------
