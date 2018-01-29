@@ -39,7 +39,7 @@ Blueprints were designed to be version controlled from the start since they esse
 
 All blueprints **MUST** have a specification file named "__Subutai.json__" in the root of the git repository. This file specifies various parameters that govern how the blueprint is used by the Subutai P2P Platform. The JSON file is pretty simple.
 
-### An Simple Blueprint
+### A Simple Blueprint
 
 Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint simply installs a static website application with a single container application. It can create a new environment or add the application to an existing environment.
 
@@ -51,7 +51,7 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
       "hostname": "www",
       "template": "apache",
       "peer-criteria": "HTTP-GROUP",
-      "size": "SMALL"
+      "size": "SMALL",
       "port-mapping": [
         {
           "protocol": "http",
@@ -103,7 +103,9 @@ Everything pretty much makes sense except perhaps this peer-criteria reference. 
 | min-free-ram   | Integer    | the minimum RAM (in MB) that **MUST** be available on the peer   |
 | min-free-disk-space | Integer | the minimum free disk (in GB) that **MUST** be available on the peer |
 
-Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users. 
+Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users.
+
+### Using Blueprints
 
 ### Blueprint Variables
 
