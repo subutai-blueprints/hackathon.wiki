@@ -120,7 +120,7 @@ To add the repository, right click on your account with mini avatar in the upper
 
 Press it to authorize you GitHub account. You should then see all with a Subutai.json file at the root will be loaded. Here's what my account looks like after loading the repository:
 
-![GitHub Authorize](images/github_loading.png)
+![GitHub Authorize](images/github_loaded.png)
 
 From here, an environment can be built with the blueprint or used to install it into an existing environment with the '_Build_' button. The blueprint can be displayed using the '_View_' button. If changes are made to the git repository the blueprint can be reloaded. When building a reload is automatically performed to make sure the freshest blueprint in the repository branch is used.
 
