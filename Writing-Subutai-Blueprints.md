@@ -215,11 +215,19 @@ The `user-variables` attribute is a map containing blueprint variables. The map 
 | default      | String     | the default value                                      |
 | validation   | String     | regex for strings, comma separated enum list, numeric range |
 
-The the fields are self explanatory minus the validation mechanism. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions are used, for numbers a numeric range expression is used. Enums just use a comma separated list, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
+The fields are self explanatory minus the validation mechanism. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions are used, for numbers a numeric range expression is used. Enums just use a comma separated list, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
 
-Provisioning with Ansible
--------------------------
+You can change the original blueprint and press reload in the GitHub Projects view to see your changes. You used the GitHub Projects view above when you authorized your GitHub account. Try building the blueprint to see what happens now. You should see the blueprint wizard prompting for the following variables:
 
+![Blueprint Wizard]()
+
+Provisioning with Devops Tools
+------------------------------
+
+Blueprints are still a bit lame without the ability to change containers. To do that, we need to enable provisioning using more sophisticated tools designed for this purpose. Blueprints can use Ansible playbooks to provision applications. 
+
+Creating Templates
+------------------
 
 
 <!--
