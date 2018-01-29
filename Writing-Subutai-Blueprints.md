@@ -9,12 +9,10 @@ Applications for Everyone
 
 One click cloud application installation is critical. People from all walks of life should be able to launch an application in their own p2p cloud instantly. It should be as easy as installing an iPhone application from the Apple App Store. Bridging this gap between non-technical users and open source products is crucial for the success of open source in the cloud era. Subutai Blueprints make cloud applications easy to install and use for mass consumption.
 
-Authoring Blueprints
---------------------
+Application Provisioning
+------------------------
 
 While enabling users en mass, technically savvy, power users and blueprint maintainers are able to tap into the powerful features of the platform. These advanced features enable the construction of distributed, load balanced, and fault tolerant applications while using best practices to manage complexity.
-
-### Continuous Provisioning
 
 Blueprints are generalized instructions on how to provision an application into a P2P cloud environment. They’re general in the sense they know nothing about the exact resources available to an environment and the network topology to make optimal choices. Blueprints just outline the steps needed to erect, update, or maintain an application when given infrastructure.
 
@@ -36,13 +34,15 @@ Provisioning occurs the first time an application is installed and subsequently 
 
 These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings to enable dynamic peer matching for their environments.
 
-### Blueprint Composition
+The Subutai.json File
+---------------------
 
 Blueprints were designed to be version controlled from the start since they essentially represent [Infrastructure as Code](http://searchitoperations.techtarget.com/definition/Infrastructure-as-Code-IAC). So technically, a blueprint can have anything in it that you can put into a git repository. 
 
 All blueprints **MUST** have a specification file named "__Subutai.json__" in the root of the git repository. This file specifies various parameters that govern how the blueprint is used by the Subutai P2P Platform. The JSON file is pretty simple, take a look ...
 
-### A Simple Blueprint
+A Simple Blueprint
+------------------
 
 Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint specifies the most simple application. It installs a web server for a static website with a single container. The blueprint can be used to create a new environment, or add the application (not much of one with its container) to an existing environment:
 
@@ -113,7 +113,8 @@ Using these and other parameters blueprint authors specify some basic environmen
 </img>
 </p>
 
-### Using the Blueprint
+Let's Test It
+-------------
 
 Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. 
 
@@ -127,7 +128,8 @@ Press it to authorize you GitHub account. You should then see all with a Subutai
 
 From here, an environment can be built with the blueprint or used to install it into an existing environment with the '_Build_' button. The blueprint can be displayed using the '_View_' button. If changes are made to the git repository the blueprint can be reloaded. When building a reload is automatically performed to make sure the freshest blueprint in the repository branch is used.
 
-### Using Variables
+Using Variables
+---------------
 
 This is a boring and static blueprint without much flexibility. It is not very feasible is it? 
 
@@ -135,9 +137,90 @@ This is a boring and static blueprint without much flexibility. It is not very f
 - What about setting the environment name?
 - Can users pick their own ports to expose their application services?
 
-These are all very valid questions and can be addressed through the use of variables. Blueprint authors can define variables to parameterize all aspects of the application. 
+These are all very valid questions and can be addressed through the use of variables. Blueprint authors can define variables to parameterize all aspects of the application. Variables are defined in the blueprint and used in place of fields in the JSON. 
 
-### Ansible Playbooks
+During application installation users of the blueprint are prompted to provide overrides for variable defaults. The choices users make while setting application values are automatically stored in the user's settings to be reused the next time the blueprint is used.   
+
+Here's what the blueprint above looks like after parameterizing some fields in JSON entities:
+
+```json
+  "name": "${environmentName}",
+  "description": "My static website",
+  "containers": [ {
+      "hostname": "${webContainerName}",
+      "template": "apache",
+      "peer-criteria": "HTTP-GROUP",
+      "size": "${webContainerSize}",
+      "port-mapping": [
+        {
+          "protocol": "http",
+          "domain": "${domainName}",
+          "internal-port": "80",
+          "external-port": "80"
+        },
+        {
+          "protocol": "tcp",
+          "domain": "${domainName}",
+          "internal-port": "22",
+          "external-port": "4040"
+        }
+      ]
+    }
+  ],
+  "peer-criteria": [ 
+    {
+      "name": "HTTP-GROUP",
+      "max-price": "5",
+      "avg-cpu-load": "50",
+      "min-free-ram": "128",
+      "min-free-disk-space": "10"
+    }
+  ],
+  "user-variables":
+  {
+    "environmentName": {
+      "description": "Enter the environment name",
+      "type": "string",
+      "default": "My-Website",
+      "validation": "[a-zA-Z0-9]+"
+    },
+    "domainName": {
+      "description": "Enter the application domain name",
+      "type": "string",
+      "default": "simpleblueprint-container",
+      "validation": "[a-zA-Z0-9]+"
+    },
+    "webContainerName": {
+      "description": "Enter the container's hostname",
+      "type": "string",
+      "default": "apache",
+      "validation": "[a-zA-Z0-9]+"
+    },
+    "webContainerSize": {
+      "description": "Set the container size to SMALL, MEDIUM, or LARGE",
+      "type": "enum",
+      "default": "SMALL",
+      "validation": "SMALL,MEDIUM,LARGE"
+    }
+  }
+}
+```
+
+The `user-variables` attribute is a map containing blueprint variables. The map key, the attribute, i.e. `webContainerSize` is the name of the variable. The blueprint author/maintainer can use these variable names in between `${}`, i.e. `${webContainerSize}`, to substitute values provided by users of the blueprint at installation time. Variable definitions have the following attributes:
+
+| Attribute    | Value Type |      Description                                       |
+| ------------ | ---------- | ------------------------------------------------------ |
+| description  | String     | a description to show the user at install time         |
+| type         | Enum       | only enum, integer, and string are currently supported |
+| default      | String     | the default value                                      |
+| validation   | String     | regex for strings, comma separated enum list, numeric range |
+
+The the fields are self explanatory minus the validation mechanism. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions are used, for numbers a numeric range expression is used. Enums just use a comma separated list, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
+
+Provisioning with Ansible
+-------------------------
+
+
 
 <!--
 PARENT_PATH: /Guides
