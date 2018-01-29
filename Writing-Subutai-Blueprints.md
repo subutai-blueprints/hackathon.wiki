@@ -46,6 +46,8 @@ A Simple Blueprint
 
 Let's dive right in and take a look at a very simple blueprint to get a quick sense of what they look like. This minimal blueprint specifies the most simple application. It installs a web server for a static website with a single container. The blueprint can be used to create a new environment, or add the application (not much of one with its container) to an existing environment:
 
+**NOTE** I will probable change this example to something more interesting and a bit more useful, maybe into a Wordpress application.
+
 ```json
 {
   "name": "My-Website",
