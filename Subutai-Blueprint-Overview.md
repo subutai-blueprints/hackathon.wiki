@@ -37,7 +37,7 @@ These rules are used to match peers dynamically to the needs of the environment 
 
 Blueprints were designed to be version controlled from the start since they essentially represent [Infrastructure as Code](http://searchitoperations.techtarget.com/definition/Infrastructure-as-Code-IAC). So technically, a blueprint can have anything in it that you can put into a git repository. 
 
-All blueprints **MUST** have a specification file named "__Subutai.json__" in the root of the git repository. This file specifies various parameters that govern how the blueprint is used by the Subutai P2P Platform. The JSON file is pretty simple.
+All blueprints **MUST** have a specification file named "__Subutai.json__" in the root of the git repository. This file specifies various parameters that govern how the blueprint is used by the Subutai P2P Platform. The JSON file is pretty simple, take a look ...
 
 ### A Simple Blueprint
 
@@ -105,7 +105,12 @@ Everything pretty much makes sense except perhaps this peer-criteria reference. 
 
 Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users.
 
-### Using Blueprints
+### Using the Blueprint
+
+Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. In the upper right hand corner you'll see your avatar. Right click to expose the popup menu to manage your settings. You'll see a '_GitHub Projects_' menu item:
+
+![GitHub Projects](images/github_projects.png)
+
 
 ### Blueprint Variables
 
