@@ -105,14 +105,15 @@ Everything pretty much makes sense except perhaps this peer-criteria reference. 
 
 Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users.
 
-### Using the Blueprint
-
-Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. In the upper right hand corner you'll see your avatar. Right click to expose the popup menu to manage your settings. You'll see a '_GitHub Projects_' menu item:
-
 <p>
 <img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
 </img>
 </p>
+
+### Using the Blueprint
+
+Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. In the upper right hand corner you'll see your avatar. Right click to expose the popup menu to manage your settings. You'll see a '_GitHub Projects_' menu item:
+
 
 ### Blueprint Variables
 
