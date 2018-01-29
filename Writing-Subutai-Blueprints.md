@@ -211,9 +211,9 @@ The `user-variables` attribute is a map containing blueprint variables. The map 
 | Attribute    | Value Type |      Description                                       |
 | ------------ | ---------- | ------------------------------------------------------ |
 | description  | String     | a description to show the user at install time         |
-| type         | Enum       | only enum, integer, and string are currently supported |
+| type         | Enum       | only `enum`, `int`, `double` and `string` are currently supported |
 | default      | String     | the default value                                      |
-| validation   | String     | regex for strings, comma separated enum list, numeric range |
+| validation   | String     | regex for strings, comma separated enum list, numeric ranges for int and double |
 
 The fields are self explanatory minus the validation mechanism. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions are used, for numbers a numeric range expression is used. Enums just use a comma separated list, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
 
