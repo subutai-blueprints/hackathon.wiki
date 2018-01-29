@@ -21,7 +21,7 @@ Blueprints are generalized instructions on how to provision an application into 
 At application provisioning time, Subutai’s orchestration engine combines environment specific information with the blueprint’s general instructions to optimally allocate or purchase resources based on several factors called environment governance rules involving criteria such as:
 
 <p>
-<img align="right" height="600" src="https://github.com/subutai-blueprints/hackathon/wiki/images/dynamic_match.png">
+<img align="right" height="500" src="https://github.com/subutai-blueprints/hackathon/wiki/images/dynamic_match.png">
 </img>
 </p>
 
