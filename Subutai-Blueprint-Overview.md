@@ -116,12 +116,9 @@ Go ahead and fork this blueprint from [example-website](https://github.com/subut
 
 To add the repository, right click on your account with mini avatar in the upper right hand corner. You'll see a popup menu drop down to manage various settings. You'll see a '_GitHub Projects_' menu item as seen on the image to the right. Select it to goto the GitHub area where you can authorize your GitHub account.
 
-<p>
-<img align="left" height="100" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_authorize.png">
-</img>
-</p>
-
 In the upper left hand corner you'll see the following '_Authorize_' button as in the image. Press it to authorize you GitHub account. You should then see all repositories loaded that have a Subutai.json file at the root. 
+
+![GitHub Authorize](images/github_authorize.png)
 
 ### Blueprint Variables
 
