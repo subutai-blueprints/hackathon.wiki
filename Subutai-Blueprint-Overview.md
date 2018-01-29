@@ -20,6 +20,11 @@ Blueprints are generalized instructions on how to provision an application into 
 
 At application provisioning time, Subutai’s orchestration engine combines environment specific information with the blueprint’s general instructions to optimally allocate or purchase resources based on several factors called environment governance rules involving criteria such as:
 
+<p>
+<img align="right" height="600" src="https://github.com/subutai-blueprints/hackathon/wiki/images/dynamic_match.png">
+</img>
+</p>
+
 - Resource Costs
 - Performance Criteria
 - Application Load Distribution
@@ -28,11 +33,6 @@ At application provisioning time, Subutai’s orchestration engine combines envi
 - Peer and Operator Reputation
 
 Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The following screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the [Subutai Hub](https://hub.subut.ai):
-
-<p>
-<img align="right" height="400" src="https://github.com/subutai-blueprints/hackathon/wiki/images/dynamic_match.png">
-</img>
-</p>
 
 These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings to enable dynamic peer matching for their environments.
 
