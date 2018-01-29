@@ -244,7 +244,7 @@ Users can clone existing container templates, log in and change them. These live
 
 Below is the Hub's Kurjun CDN interface where you can also upload your templates and manage them. Notice there are there areas one of which is the APT repository interface. You can upload software packages there to make them automatically available through `apt-get`.
 
-![Hub's Kurjun CDN Interface](hub_kurjun.png)
+![Hub's Kurjun CDN Interface](images/hub_kurjun.png)
 
 Using Devops Tools
 ------------------
