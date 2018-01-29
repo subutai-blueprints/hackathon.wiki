@@ -112,7 +112,14 @@ Using these and other parameters blueprint authors specify some basic environmen
 
 ### Using the Blueprint
 
-Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. In the upper right hand corner you'll see your avatar. Right click to expose the popup menu to manage your settings. You'll see a '_GitHub Projects_' menu item:
+Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. 
+
+To add the repository, right click on your account with mini avatar in the upper right hand corner. You'll see a popup menu drop down to manage various settings. You'll see a '_GitHub Projects_' menu item as seen on the image to the right. Select it to goto the GitHub area where you can authorize your GitHub account. In the upper left hand corner you'll see the following '_Authorize_' button as in the image below:
+
+<p>
+<img align="left" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_authorize.png">
+</img>
+</p>
 
 
 ### Blueprint Variables
