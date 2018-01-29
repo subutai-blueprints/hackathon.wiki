@@ -18,5 +18,6 @@
 <details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/Guides><b>Guides</b></a></summary>
    
    [External Resources](https://github.com/subutai-blueprints/hackathon/wiki/External-Resources)    
+   [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints)    
 </details>
 
