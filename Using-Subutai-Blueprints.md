@@ -9,6 +9,8 @@ Blueprint authors can expose their blueprints for free or for some "Goodwill". A
 
 ![MatterMost View](images/hub_bazaar_mattermost.png)
 
+Press the `Build` button to start up the wizard to build either a new environment or install into an existing one.
+
 The Blueprint Wizard
 --------------------
 
