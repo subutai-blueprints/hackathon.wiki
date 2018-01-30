@@ -16,7 +16,7 @@ The Blueprint Wizard
 
 When you select a blueprint to install an application, a wizard will guide you through the application installation. Blueprints can interact with users through the wizard to get additional information almost like a traditional installer. Blueprint authors can use variables to parameterize the installation of the cloud application. Based on values provided from the user, the installation occurs differently or configures itself differently. Here's a screenshot of the wizard while installing MatterMost:
 
-![Blueprint Wizard: MatterMost Installation](hub_blueprint_wizard.png)
+![Blueprint Wizard: MatterMost Installation](images/hub_blueprint_wizard.png)
 
 
 <!--
