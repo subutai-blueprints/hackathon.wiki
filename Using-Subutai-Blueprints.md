@@ -75,11 +75,14 @@ We're getting close into the realm of [Writing Subutai Blueprints](https://githu
 
 ### Fork GitHub Projects
 
+<p>
+<img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
+</img>
+</p>
+
 Blueprints are integrated with git. Users can launch blueprints in git repositories that contain them and the software they're associated with. This makes for a very nice workflow for developers, and makes it easy for new comers to use the application. 
 
 Users can fork GitHub projects for example and use the GitHub Projects profile area to launch those blueprints. Any project with a Subutai.json in the repository root will be loaded as a private blueprint. If you like you can publish those blueprints to the Bazaar as well.
-
-![GitHub Projects](images/github_projects.png)    
 
 Once the projects are loaded you can build new environments with the application or install the application into existing environments. The blueprint does **NOT** need to be published at the Subutai Hub's Bazaar.
 
