@@ -1,5 +1,5 @@
-Platform Gas
-------------
+Resource Exchange
+-----------------
 
 In short, it is an exchangeable platform asset, or in lay terms a kind of internal digital currency on the platform. It's like stuff in a video game that you can trade with others in the game.
 
