@@ -1,11 +1,21 @@
-Install Bazaar Blueprints
--------------------------
+Blueprints generally specify how P2P cloud applications are installed into [Subutai Environments](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Environment%3F). Blueprints can be published by authors on the [Subutai Hub's](https://hub.subut.ai) Bazaar. The Bazaar is a marketplace for [Subutai Peer](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Peer%3F) Plugins (used to extend the functionality of a peer) and for blueprints.
 
-Authors can publish their blueprints [Subutai Hub's](https://hub.subut.ai) Bazaar. Users can then directly use these blueprints to create new environments with the blueprint application, or add the application to existing environments. He's a screenshot of the bazaar:
+There are three ways in which users can trigger the installation of an application, either into a new environment or into an existing environment on the Subutai Hub:
+
+- From the bazaar when searching for application blueprints
+- From an existing environment's `Applications` tab by pressing the `Add Application` button
+- From the GitHub Projects associated with your profile
+
+These are explained in more detail with screenshots in the sections to follow.   
+
+Bazaar: Application Blueprints
+------------------------------
+
+Authors can publish their application blueprints [Subutai Hub's](https://hub.subut.ai) Bazaar. Users can then directly use these blueprints to create new environments with the blueprint's application, or add the application to an existing environments. He's a screenshot of the bazaar:
 
 ![Subutai Bazaar](images/hub_bazaar.png)
 
-Blueprint authors can expose their blueprints for free or for some [Subutai&#8482; GoodWill](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F). All the blueprints are open source so yes this is for rewarding good deeds. See the guide on [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints) to publish your own blueprints. Here's a view of the MatterMost blueprint information view once it is selected on the bazaar:
+Blueprint authors can "`Publish`" their application blueprints on the Bazaar to be used for free or for some [Subutai&#8482; GoodWill](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F). All the blueprints are open source so yes this is for sincerely rewarding good deeds. If you wanted to, you could still fork their public repository and use the blueprint privately, but why not contribute back? See the guide on [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints) to author and publish your own blueprints. Here's a view of the MatterMost blueprint view at the Bazaar once it is selected:
 
 ![MatterMost View](images/hub_bazaar_mattermost.png)
 
@@ -56,20 +66,29 @@ Blueprint authors may specify SSH key name references. This is the name of a def
 
 This feature makes it really nice to include Subutai.json files in Open Source projects in git repositories. Anyone can launch a cloud application and use their own keys to securely access the containers in the application's stack even though the key reference is the same.
 
-Private Blueprints
-------------------
+GitHub: Private Blueprints
+--------------------------
 
-We're getting close into the realm of [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints), however you don't have to write your own. You can use blueprints others have made, but have not published on the Subutai Bazaar.
+We're getting close into the realm of [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints), however you don't have to write your own. You can use blueprints others have made yet have not published on the Subutai Bazaar.
 
 ### Fork GitHub Projects
 
-Blueprints heavily rely on git integration. The Subutai Hub let's users launch blueprints present in GitHub repositories. You can fork existing GitHub Open Source Projects that have a Subutai.json in the repository root. You can then load the project via the `GitHub Projects` area of your profile.
+Blueprints are integrated with git. Users can launch blueprints in git repositories that contain them and the software they're associated with. This makes for a very nice workflow for developers, and makes it easy for new comers to use the application. 
+
+Users can fork GitHub projects for example and use the GitHub Projects profile area to launch those blueprints. Any project with a Subutai.json in the repository root will be loaded as a private blueprint. If you like you can publish those blueprints to the Bazaar as well.
 
 ![GitHub Projects](images/github_projects.png)    
 
-Once the projects are loaded you can build new environments with the application or install the application into existing environments. The blueprint does not need to be published at the Subutai Hub.
+Once the projects are loaded you can build new environments with the application or install the application into existing environments. The blueprint does **NOT** need to be published at the Subutai Hub's Bazaar.
 
 ![GitHub Projects View](images/github_loaded.png)
+
+Environment Applications
+------------------------
+
+You can launch both publish bazaar blueprints and private GitHub blueprints through an environment's `Applications` tab. There's a button there, `Add Applications` which opens a dialog that offers users two categories of application blueprints to select from: published application blueprints, and private application blueprints.
+
+![Environment Applications Tab](images/hub_env_apps.png)
 
 <!--
 PARENT_PATH: /Guides
