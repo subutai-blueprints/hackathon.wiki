@@ -69,6 +69,8 @@ Blueprints heavily rely on git integration. The Subutai Hub let's users launch b
 
 Once the projects are loaded you can build new environments with the application or install the application into existing environments. The blueprint does not need to be published at the Subutai Hub.
 
+![GitHub Projects View](images/github_loaded.png)
+
 <!--
 PARENT_PATH: /Guides
 ORIGIN: github
