@@ -6,7 +6,7 @@ There are three ways in which users can trigger the installation of an applicati
 - From the `GitHub Projects` associated with your profile
 - From an environment's `Applications` tab: the `Add Application` button
 
-These are explained in more detail with screenshots in the sections to follow.   
+These pathways are explained in detail within the following sections.
 
 Bazaar: Application Blueprints
 ------------------------------
