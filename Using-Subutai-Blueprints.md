@@ -13,6 +13,8 @@ Bazaar: Application Blueprints
 
 Authors can publish their application blueprints [Subutai Hub's](https://hub.subut.ai) Bazaar. Users can then directly use these blueprints to create new environments with the blueprint's application, or add the application to an existing environments. He's a screenshot of the bazaar:
 
+![TODO - screenshot is ancient ... need to update with tabs]()
+
 ![Subutai Bazaar](images/hub_bazaar.png)
 
 Blueprint authors can "`Publish`" their application blueprints on the Bazaar to be used for free or for some [Subutai&#8482; GoodWill](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F). All the blueprints are open source so yes this is for sincerely rewarding good deeds. If you wanted to, you could still fork their public repository and use the blueprint privately, but why not contribute back? See the guide on [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints) to author and publish your own blueprints. Here's a view of the MatterMost blueprint view at the Bazaar once it is selected:
