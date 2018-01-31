@@ -2,9 +2,9 @@ Blueprints generally specify how P2P cloud applications are installed into [Subu
 
 There are three ways in which users can trigger the installation of an application, either into a new environment or into an existing environment on the Subutai Hub:
 
-- From the bazaar when searching for application blueprints
-- From an existing environment's `Applications` tab by pressing the `Add Application` button
-- From the GitHub Projects associated with your profile
+- From the Bazaar when searching for application blueprints
+- From the `GitHub Projects` associated with your profile
+- From an environment's `Applications` tab: the `Add Application` button
 
 These are explained in more detail with screenshots in the sections to follow.   
 
