@@ -76,7 +76,7 @@ We're getting close into the realm of [Writing Subutai Blueprints](https://githu
 ### Fork GitHub Projects
 
 <p>
-<img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
+<img align="right" width="300" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
 </img>
 </p>
 
