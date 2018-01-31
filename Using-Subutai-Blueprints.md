@@ -1,10 +1,12 @@
 Blueprints generally specify how P2P cloud applications are installed into [Subutai Environments](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Environment%3F). Blueprints can be published by authors on the [Subutai Hub's](https://hub.subut.ai) Bazaar. The Bazaar is a marketplace for [Subutai Peer](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Peer%3F) Plugins (used to extend the functionality of a peer) and for blueprints.
 
-There are three ways in which users can trigger the installation of an application, either into a new environment or into an existing environment on the Subutai Hub:
+There are three ways in which users can trigger the installation of an application:
 
-- From the Bazaar when searching for application blueprints
-- From the `GitHub Projects` associated with your profile
-- From an environment's `Applications` tab: the `Add Application` button
+1. From the Bazaar when searching for application blueprints
+2. From the `GitHub Projects` associated with your profile
+3. From an environment's `Applications` tab: the `Add Application` button
+
+> **NOTE** If you want to install into an existing environment you **MUST** use the third option by navigating to an existing environment and adding the application. See [Environment: Applications Tab]().
 
 These pathways are explained in detail within the following sections.
 
