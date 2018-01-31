@@ -5,7 +5,7 @@ Authors can publish their blueprints [Subutai Hub's](https://hub.subut.ai) Bazaa
 
 ![Subutai Bazaar](images/hub_bazaar.png)
 
-Blueprint authors can expose their blueprints for free or for some Subutai&#8482; GoodWill. All the blueprints are open source so yes this is for rewarding good deeds. See the guide on [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints) to publish your own blueprints. Here's a view of the MatterMost blueprint information view once it is selected on the bazaar:
+Blueprint authors can expose their blueprints for free or for some [Subutai&#8482; GoodWill](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F). All the blueprints are open source so yes this is for rewarding good deeds. See the guide on [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints) to publish your own blueprints. Here's a view of the MatterMost blueprint information view once it is selected on the bazaar:
 
 ![MatterMost View](images/hub_bazaar_mattermost.png)
 
@@ -22,7 +22,7 @@ When you select a blueprint to install an application, a wizard will guide you t
 
 When installing a blueprint application users are presented with an initial list of peers from all the available peers on the system. These are peers selected by constraints specified by the application author who knows a thing or two about the needs of the application. Don't worry you can adapt the environment as you please later on or just select your own peers which are also displayed. 
 
-One of the questions users are asked by application blueprints is the max price constraint. Not all peers are free. Peer owners may choose to sell their resources for the market price of "GoodWill" or use their own prices for the various container sizes. 
+One of the questions users are asked by application blueprints is the max price constraint. Not all peers are free. Peer owners may choose to sell their resources for the market price of "GoodWill" or use their own prices for the various container sizes.
 
 In this case, you will be charged hourly for the prices 
 
