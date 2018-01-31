@@ -6,7 +6,7 @@ There are three ways in which users can trigger the installation of an applicati
 2. From the `GitHub Projects` associated with your profile
 3. From an environment's `Applications` tab: the `Add Application` button
 
-> **NOTE** If you want to install into an existing environment you **MUST** use the third option by navigating to an existing environment and adding the application. See [Environment: Applications Tab](https://github.com/subutai-blueprints/hackathon/wiki/Using-Subutai-Blueprints#environment-applications-tab).
+> **NOTE:** If you want to install into an existing environment you **MUST** use the third option by navigating to an existing environment and adding the application. See [Environment: Applications Tab](https://github.com/subutai-blueprints/hackathon/wiki/Using-Subutai-Blueprints#environment-applications-tab).
 
 The different ways to install applications using blueprints are explained in detail within the following sections.
 
