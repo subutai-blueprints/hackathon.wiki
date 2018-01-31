@@ -1,12 +1,12 @@
 Resource Exchange
 -----------------
 
-In short, it is an exchangeable platform asset, or in lay terms a kind of internal digital currency on the platform. It's like stuff in a video game that you can trade with others in the game.
+In short, Subutai&#8482; GoodWill is an exchangeable platform asset, or in lay terms a kind of internal digital currency on the platform. It's like an asset in a video game that you can trade with others in the game.
 
 What is it worth?
 -----------------
 
-That all depends on you and others on the platform. Subutai let's people determine the market value of the "Goodwill" based on what they're willing to trade for it in computer resources. 
+That all depends on you and others on the platform. Subutai let's people determine the market value of the "GoodWill" based on what they're willing to trade for it in computer resources. 
 
 ### Container Sizes
 
@@ -24,7 +24,7 @@ The platform has preset container types (various container resource configuratio
 
 ### Market Value
 
-People on the platform can keep their peers private or just share them with select people and not even bother renting their resources. Others can rent resources for "Goodwill". The market value in "Goodwill" of these containers on January 28th, 2018 is: 
+People on the platform can keep their peers private or just share them with select people and not even bother renting their resources. Others can rent resources for "GoodWill". The market value in "GoodWill" of these containers on January 28th, 2018 is: 
 
 <p>
 <img align="right" src="https://github.com/subutai-blueprints/hackathon/wiki/images/market_value.png">
@@ -40,14 +40,14 @@ When participants rent resources from each other they can create their own price
 Is it a cryptocurrency?
 -----------------------
 
-No it is not, well not yet, and even then it gets fuzzy. "Goodwill" right now has no association with cryptocurrency, however we're looking at efficient ways the blockchain can back it. This is mostly in case a Hub implementation gets hacked and needs to reconstitute people's "Goodwill" balances. However it does not make sense to turn it into a cryptocurrency at the moment.
+No it is not, well not yet, and even then it gets fuzzy. "GoodWill" right now has no association with cryptocurrency, however we're looking at efficient ways the blockchain can back it. This is mostly in case a Hub implementation gets hacked and needs to reconstitute people's "GoodWill" balances. However it does not make sense to turn it into a cryptocurrency at the moment.
 
 Why not?
 --------
 
 The minuscule container resources are so cheap to use and rent per hour that the "costs" on all axes of transacting using existing blockchains would not justify the purchase. There are some techniques we're looking at like off chain streams for micro-transactions etc.
 
-One approach eventually is to model "Goodwill" as an asset token, like Bancor's SmartToken. These are all ideas floating around. Join us on the [Subutai Slack](https://slack.subut.ai/) if you want to discuss how we can model the market better. We're keen on doing that in a community driven manner as well.
+One approach eventually is to model "GoodWill" as an asset token, like Bancor's SmartToken. These are all ideas floating around. Join us on the [Subutai Slack](https://slack.subut.ai/) if you want to discuss how we can model the market better. We're keen on doing that in a community driven manner as well.
 
 <!--
 PARENT_PATH: /FAQ
