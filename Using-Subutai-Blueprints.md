@@ -85,8 +85,8 @@ Once the projects are loaded you can build new environments with the application
 
 ![GitHub Projects View](images/github_loaded.png)
 
-Environment Applications
-------------------------
+Environment: Applications Tab
+-----------------------------
 
 You can launch both publish bazaar blueprints and private GitHub blueprints through an environment's `Applications` tab. There's a button there, `Add Applications` which opens a dialog that offers users two categories of application blueprints to select from: published application blueprints, and private application blueprints.
 
