@@ -3,6 +3,11 @@
 
 [**Prizes**](https://github.com/subutai-blueprints/hackathon/wiki/Prizes)
 
+<details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/Uncategorized><b>Uncategorized</b></a></summary>
+   
+   [Contest Rules](https://github.com/subutai-blueprints/hackathon/wiki/Contest-Rules)    
+</details>
+
 <details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/FAQ><b>FAQ</b></a></summary>
    
    [How can I sign up?](https://github.com/subutai-blueprints/hackathon/wiki/How-can-I-sign-up%3F)    
