@@ -13,7 +13,7 @@ Blueprint authors are open source warriors (Baatyr in Mongolian) in the battle f
 Helping Allies Win
 ------------------
 
-The platform supports Open Source Projects to gain more users that would never have used their product, and that could make all the difference for them to prosper. It brings users closer to the communities that provide FOSS products. See the [Open Source Contribution Program](https://subutai.io/helping-the-good-guys.html) for more details on how Subutai provides direct resource assistance to Open Source Projects. Besides spreading a lot of “good will” and helping Open Source, blueprint authors in turn get Goodwill when they host their blueprints on the [Subutai Hub](https://hub.subut.ai).
+The platform supports Open Source Projects to gain more users that would never have used their product, and that could make all the difference for them to prosper. It brings users closer to the communities that provide FOSS products. See the [Open Source Contribution Program](https://subutai.io/helping-the-good-guys.html) for more details on how Subutai provides direct resource assistance to Open Source Projects. Besides spreading a lot of “good will” and helping Open Source, blueprint authors in turn get [Subutai&#8482; GoodWill](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F) when they host their blueprints on the [Subutai Hub](https://hub.subut.ai).
 
 <!--
 PARENT_PATH: /FAQ
