@@ -1,7 +1,7 @@
 Everyone wins!
 --------------
 
-Each participant automatically gets 500 ["Goodwill"](https://github.com/subutai-blueprints/hackathon/wiki/What-is-"Goodwill"%3F) (or GW for short) just for signing up. 
+Each participant automatically gets 500 ["GoodWill"](https://github.com/subutai-blueprints/hackathon/wiki/What-is-"GoodWill"%3F) (or GW for short) just for signing up. 
 
 Successful Blueprints
 ---------------------
