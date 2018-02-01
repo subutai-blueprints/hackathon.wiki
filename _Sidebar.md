@@ -22,6 +22,7 @@
 
 <details><summary><a href=https://github.com/subutai-blueprints/hackathon/wiki/Guides><b>Guides</b></a></summary>
    
+   [Branding Features](https://github.com/subutai-blueprints/hackathon/wiki/Branding-Features)    
    [External Resources](https://github.com/subutai-blueprints/hackathon/wiki/External-Resources)    
    [Using Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Using-Subutai-Blueprints)    
    [Writing Subutai Blueprints](https://github.com/subutai-blueprints/hackathon/wiki/Writing-Subutai-Blueprints)    
