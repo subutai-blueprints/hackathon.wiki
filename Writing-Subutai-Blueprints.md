@@ -62,13 +62,13 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
       "port-mapping": [
         {
           "protocol": "http",
-          "domain": "mywebsite.env.subutai.cloud",
+          "domain": "mywebsite.envs.subutai.cloud",
           "internal-port": "80",
           "external-port": "80"
         },
         {
           "protocol": "tcp",
-          "domain": "mywebsite.env.subutai.cloud",
+          "domain": "mywebsite.envs.subutai.cloud",
           "internal-port": "22",
           "external-port": "4040"
         }
@@ -98,7 +98,7 @@ Things start to get interesting in the `containers` array of JSON objects. These
 | `hostname`     | String     | the name of the container host in the environment                |
 | `template`     | String     | the template to use from the template repository                 |
 | `peer-criteria`| String     | reference to the peer selection criteria section                 |
-| `size`         | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22Goodwill%22%3F#container-sizes)|
+| `size`         | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F#container-sizes)|
 
 The `port-mapping` attribute is a an array of port and DNS name mapping settings. Here we're mapping service ports to be exposed by the container: both HTTP and SSH are exposed to the outside world. 
 
@@ -109,7 +109,7 @@ Everything pretty much makes sense except perhaps this peer-criteria reference. 
 | Attribute      | Value Type | Description                                                      |
 | -------------- | ---------- | ---------------------------------------------------------------- | 
 | name           | String     | the name of the peer-criteria to reference it                    |
-| max-price      | Integer    | the maximum price to pay for a container in "Goodwill" per hour  |
+| max-price      | Integer    | the maximum price to pay for a container in "GoodWill" per hour  |
 | avg-cpu-load   | Integer    | the maximum cpu load on the peer as a percentage                 |
 | min-free-ram   | Integer    | the minimum RAM (in MB) that **MUST** be available on the peer   |
 | min-free-disk-space | Integer | the minimum free disk (in GB) that **MUST** be available on the peer |
