@@ -13,4 +13,4 @@ Advice
 ------
 
 1. The more features of blueprints you use, the higher your chances of a successful submission.
-2. The more you document your blueprint
+2. The more you document your blueprint, the higher your chances of a successful submission.
