@@ -205,7 +205,7 @@ Here's what the blueprint above looks like after parameterizing some fields in J
     },
     "domainName": {
       "description": "Enter the application domain name",
-      "type": "string",
+      "type": "domain",
       "default": "simpleblueprint-container",
       "validation": "[a-zA-Z0-9]+"
     },
