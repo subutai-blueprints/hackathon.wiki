@@ -240,6 +240,8 @@ The fields are self explanatory perhaps with the exception of the `validation` a
 
 The `domain` variable type is very special. It will only accept domains by pulling them in from the Hub user's profile. Hub users can create sub domains under the base `envs.subutai.cloud` using the Hub.
 
+[TODO screenshot showing domains area]
+
 > Right now custom user domains are not supported but on our short list. Later on with some breathing room, we will support using your own custom domains as well as registering new domains with the Hub. 
 
 You can change the original blueprint and press reload in the GitHub Projects view to see your changes. You used the GitHub Projects view above when you authorized your GitHub account. Try building the blueprint to see what happens now. You should see the blueprint wizard prompting for the following variables:
