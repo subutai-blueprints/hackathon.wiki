@@ -230,13 +230,17 @@ The `user-variables` attribute is a map containing blueprint variables. The map 
 | Attribute    | Value Type |      Description                                       |
 | ------------ | ---------- | ------------------------------------------------------ |
 | description  | String     | a description to show the user at install time         |
-| type         | Enum       | only `enum`, `int`, `double` and `string` are currently supported |
+| type         | Enum       | `enum`, `int`, `double`, `domain` `string` |
 | default      | String     | the default value                                      |
 | validation   | String     | regex for strings, comma separated enum list, numeric ranges for int and double |
 
-The fields are self explanatory perhaps with the exception of the `validation` attribute. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions validators are used to make sure strings conform to the patter. Enums just use a comma separated list of values, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.  
+The fields are self explanatory perhaps with the exception of the `validation` attribute. This field allows the blueprint installation wizard to validate values provided by users. For strings Java Regular Expressions validators are used to make sure strings conform to the patter. Enums just use a comma separated list of values, and users are offered these values in a drop down combobox so validation is not necessary since these are the only options presented.
 
 > **AVAILABLE IN THE NEXT RELEASE** For numbers (int and double types) a numeric range expression will be used for validation checks. 
+
+The `domain` variable type is very special. It will only accept domains by pulling them in from the Hub user's profile. Hub users can create sub domains under the base `envs.subutai.cloud` using the Hub.
+
+> Right now custom user domains are not supported but on our short list. Later on with some breathing room, we will support using your own custom domains as well as registering new domains with the Hub. 
 
 You can change the original blueprint and press reload in the GitHub Projects view to see your changes. You used the GitHub Projects view above when you authorized your GitHub account. Try building the blueprint to see what happens now. You should see the blueprint wizard prompting for the following variables:
 
