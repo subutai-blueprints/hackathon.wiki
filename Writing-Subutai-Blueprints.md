@@ -53,6 +53,7 @@ Let's dive right in and take a look at a very simple blueprint to get a quick se
   "name": "My-Website",
   "description": "My static website",
   "version": "1.0.0",
+  "ssh-key": "my-website",
   "author": "https://github.com/akarasulu",
   "containers": [ {
       "hostname": "www",
@@ -91,6 +92,12 @@ The top level JSON object holds attributes for the `name` of the environment to 
 
 The `version` and `author` attributes are pretty self explanatory.
 
+### SSH Access Control
+
+In the Hub, users can associate public SSH keys with their accounts. The `ssh-key` attributes value is a reference to a user profile SSH key to use. This way, blueprints can reference a key, and the platform substitutes the user's profile key for it and injects it into the authorized_keys file of all the containers in the blueprint.
+
+### Containers
+
 Things start to get interesting in the `containers` array of JSON objects. These are references to container templates to use to build container hosts within the P2P environment. The attributes are listed with a brief description in the table below:
 
 | Attribute      | Value Type | Description                                                      |
@@ -100,9 +107,13 @@ Things start to get interesting in the `containers` array of JSON objects. These
 | `peer-criteria`| String     | reference to the peer selection criteria section                 |
 | `size`         | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F#container-sizes)|
 
+### External Ports
+
 The `port-mapping` attribute is a an array of port and DNS name mapping settings. Here we're mapping service ports to be exposed by the container: both HTTP and SSH are exposed to the outside world. 
 
 > **NOTE**: all Subutai Containers templates are required to have at least SSH installed and available even if not exposed outside of a [Subutai Environment](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Environment%3F).
+
+### Peer Criteria
 
 Everything pretty much makes sense except perhaps this peer-criteria reference. It is a pointer into the next JSON object array of peer selection criteria. As mentioned earlier, these are similar to query parameters used to lookup peers satisfying some constraints. The criteria is used to offer the users of the blueprint an initial list of peers to select from which satisfy the blueprint author's suggested environmental conditions:
 
