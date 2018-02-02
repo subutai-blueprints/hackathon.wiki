@@ -346,7 +346,7 @@ With Ansible and it's playbooks you can automatically provision and re-provision
 
 Let's go over the objects and attributes in this `ansible-configuration` JSON object. The `source-url` points to where an archive of the entire repository can be downloaded. This is downloaded into a container in the environment with ansible installed on it. Once downloaded and extracted into the ansible container, the playbook file referenced by the `ansible-playbook` attribute is found and executed.
 
-The ansible playbook is the entry point. Several other executables, programs, and scripts may be run to provision the application. These will be referenced by the playbook and ansible does the rest. Before running the playbook the platform populates the ansible inventor with groups. The default is `all` and every container in the blueprint is put into that super set. Blueprint authors can define other groups like in this example a group called `web-servers` was specified with the web container's hostname using a variable. 
+The ansible playbook is the entry point. Several other executables, programs, and scripts may be run to provision the application. These will be referenced by the playbook and ansible does the rest. Before running the playbook the platform populates the ansible inventory with groups. The default is `all` and every container in the blueprint is put into that super set. Blueprint authors can define other groups like in this example a group called `web-servers` was specified with the web container's hostname using a variable. 
 
 Key value pairs can be provided to ansible using the `arguments` attribute. When combined with `user-variables` this allows unlimited possibilities for blueprint authors. 
 
