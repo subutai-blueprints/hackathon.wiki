@@ -343,10 +343,10 @@ With Ansible and it's playbooks you can automatically provision and re-provision
   "ansible-configuration": {
     "source-url": "https://github.com/subutai-blueprints/example-website/archive/master.zip",
     "ansible-playbook": "setup-site.yml",
-    "arguments": [
+    "extra-vars": [
       {
-        "key": "arg1",
-        "value": "arg2"  
+        "key": "foo",
+        "value": "bar"  
       }
     ],
     "groups": [
@@ -365,7 +365,7 @@ Let's go over the objects and attributes in this `ansible-configuration` JSON ob
 
 The ansible playbook is the entry point. Several other executables, programs, and scripts may be run to provision the application. These will be referenced by the playbook and ansible does the rest. Before running the playbook the platform populates the ansible inventory with groups. The default is `all` and every container in the blueprint is put into that super set. Blueprint authors can define other groups like in this example a group called `web-servers` was specified with the web container's hostname using a variable. 
 
-Key value pairs can be provided to ansible using the `arguments` attribute. When combined with `user-variables` this allows unlimited possibilities for blueprint authors. 
+Extra variable key/value pairs can be provided to ansible using the `extra-vars` JSON attribute. This injects variables using ansible's `--extra-vars` command line parameter. When combined with user feedback using `user-variables` this allows unlimited possibilities for blueprint authors. There's nothing you can't do to parameterize the installation of an application stack.
 
 <!--
 PARENT_PATH: /Guides
