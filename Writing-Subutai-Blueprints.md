@@ -30,7 +30,7 @@ At application provisioning time, Subutai’s orchestration engine combines envi
 - Security Requirements
 - Peer and Operator Reputation
 
-Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the [Subutai Hub](https://hub.subut.ai).
+Provisioning occurs the first time an application is installed and subsequently to upgrade it, or to adjust resources and runtime parameters to changing conditions. The triggers to provision the application may be manual or automatic. Provisioning should be viewed as a perpetual process rather than a one time event. This is the only way to adapt to changing conditions to maintain a the "**desired state**". Automatic perpetual provisioning is enabled when an environment is flagged to use dynamic matching. The screenshot show’s the governance rules used to manage dynamic environment and application provisioning on the [Subutai Bazaar](https://bazaar.subutai.io).
 
 These rules are used to match peers dynamically to the needs of the environment owner and to respond to changes over time. Some of these same parameters are also available to Blueprint authors. Blueprints use them to produce an initial set of peers an environment owner can choose from when creating a new environment using a blueprint. Later on the environment owner can use similar settings to enable dynamic peer matching for their environments.
 
@@ -94,7 +94,7 @@ The `version` and `author` attributes are pretty self explanatory.
 
 ### SSH Access Control
 
-In the Hub, users can associate public SSH keys with their accounts. The `ssh-key` attributes value is a reference to a user profile SSH key to use. This way, blueprints can reference a key, and the platform substitutes the user's profile key for it and injects it into the authorized_keys file of all the containers in the blueprint.
+In the [Subutai Bazaar](https://bazaar.subutai.io), users can associate public SSH keys with their accounts. The `ssh-key` attributes value is a reference to a user profile SSH key to use. This way, blueprints can reference a key, and the platform substitutes the user's profile key for it and injects it into the authorized_keys file of all the containers in the blueprint.
 
 ### Containers
 
@@ -135,7 +135,7 @@ Using these and other parameters blueprint authors specify some basic environmen
 Let's Test It
 -------------
 
-Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Hub](https://hub.subut.ai). We can launch the blueprint by adding the GitHub Repository you just forked to your account. 
+Go ahead and fork this blueprint from [example-website](https://github.com/subutai-blueprints/example-website). Then log into your account on the [Subutai Bazaar](https://bazaar.subutai.io). We can launch the blueprint by adding the GitHub Repository you just forked to your account. 
 
 To add the repository, right click on your account with mini avatar in the upper right hand corner. You'll see a popup menu drop down to manage various settings. You'll see a '_GitHub Projects_' menu item as seen on the image to the right. Select it to goto the GitHub area where you can authorize your GitHub account. In the upper left hand corner you'll see the following '_Authorize_' button. 
 
@@ -238,11 +238,11 @@ The fields are self explanatory perhaps with the exception of the `validation` a
 
 > **AVAILABLE IN THE NEXT RELEASE** For numbers (int and double types) a numeric range expression will be used for validation checks. 
 
-The `domain` variable type is very special. It will only accept domains by pulling them in from the Hub user's profile. Hub users can create sub domains under the base `envs.subutai.cloud` using the Hub.
+The `domain` variable type is very special. It will only accept domains by pulling them in from the Bazaar user's profile. Bazaar users can create subdomains under the base `envs.subutai.cloud` using the Bazaar.
 
 [TODO screenshot showing domains area]
 
-> Right now custom user domains are not supported but on our short list. Later on with some breathing room, we will support using your own custom domains as well as registering new domains with the Hub. 
+> Right now custom user domains are not supported but on our short list. Later on with some breathing room, we will support using your own custom domains as well as registering new domains with the Bazaar. 
 
 You can change the original blueprint and press reload in the GitHub Projects view to see your changes. You used the GitHub Projects view above when you authorized your GitHub account. Try building the blueprint to see what happens now. You should see the blueprint wizard prompting for the following variables:
 
@@ -256,7 +256,7 @@ Uploading Custom Templates
 </img>
 </p>
 
-You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN, called Kurjun. See how to get to the Hub's CDN interface to the right.
+You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN. See how to get to the Bazaar's CDN interface to the right.
 
 > **Kurjun** a Mongol horseman's saddle bag to keep things like flints, small tools, and food.
 
@@ -265,9 +265,9 @@ Users can clone existing container templates, log in and change them. These live
 - [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI)
 - [Create Templates from Console](https://github.com/subutai-io/base/wiki/Create-Templates-from-Console) 
 
-Below is the Hub's Kurjun CDN interface where you can also upload your templates and manage them. Notice there are there areas one of which is the APT repository interface. You can upload software packages there to make them automatically available through `apt-get`.
+Below is the Bazaar's CDN interface where you can also upload your templates and manage them. Notice there are there areas one of which is the APT repository interface. You can upload software packages there to make them automatically available through `apt-get`.
 
-![Hub's Kurjun CDN Interface](images/hub_kurjun.png)
+![Bazaar's CDN Interface](images/hub_kurjun.png)
 
 Using Devops Tools
 ------------------
