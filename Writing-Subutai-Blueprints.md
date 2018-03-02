@@ -258,8 +258,6 @@ Uploading Custom Templates
 
 You'll notice we used an existing container template in the blueprint examples so far. Although discouraged, for blueprints, custom templates might be needed in some cases. Subutai allows users to modify existing templates and upload them to the template repository served over Subutai's CDN. See how to get to the Bazaar's CDN interface to the right.
 
-> **Kurjun** a Mongol horseman's saddle bag to keep things like flints, small tools, and food.
-
 Users can clone existing container templates, log in and change them. These live containers can then be promoted and exported to become templates. They can then be pushed to the repository to be shared with others or made accessible to only your environments. You can control the privacy level of the template. There are two ways in which you can do this: through the UI console of a peer, or on the command line inside the peer. These external guides document the steps needed:
 
 - [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI)
