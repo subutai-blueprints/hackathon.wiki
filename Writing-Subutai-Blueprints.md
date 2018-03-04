@@ -163,6 +163,7 @@ During application installation users of the blueprint are prompted to provide o
 Here's what the blueprint above looks like after parameterizing some fields in JSON entities:
 
 ```json
+{
   "name": "${environmentName}",
   "description": "My static website",
   "containers": [ {
