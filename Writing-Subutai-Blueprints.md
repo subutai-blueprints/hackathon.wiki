@@ -280,6 +280,7 @@ So ok, don't use custom templates. Then how do I automate installation steps and
 With Ansible and it's playbooks you can automatically provision and re-provision applications to achieve the Nirvana of continuous provisioning to always maintain an application's desired state. With one or more playbooks, shell scripts etc, you can do virtually anything you want to configure and build up the application. Here's how we can modify our blueprint and have it use a playbook inside the repository, which of course is all version controlled:
 
 ```json
+{
   "name": "${environmentName}",
   "description": "My static website",
   "containers": [ {
