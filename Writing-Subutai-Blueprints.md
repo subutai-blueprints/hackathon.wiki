@@ -367,6 +367,31 @@ The ansible playbook is the entry point. Several other executables, programs, an
 
 Extra variable key/value pairs can be provided to ansible using the `extra-vars` JSON attribute. This injects variables using ansible's `--extra-vars` command line parameter. When combined with user feedback using `user-variables` this allows unlimited possibilities for blueprint authors. There's nothing you can't do to parameterize the installation of an application stack.
 
+### Python Interpreter
+
+Ansible uses Python 2 by default but you might have containers and blueprints using python 3 or a mixture of them. Subutai Blueprints take this into account and allow BP designers to specify a python interpreter to use for different groups of containers. You can add the python-interpreter to use for a group like so:
+
+```
+    "groups": [
+      {
+        "name": "python3",
+        "python-interpreter": "/usr/bin/python3",
+        "hostnames": [
+          "ubutnu161"
+        ]
+      },
+      {
+        "name": "python2",
+        "hostnames": [
+          "debianstretch"
+        ]
+      }      
+    ]
+  },
+```
+
+You can use this same `python-interpreter` attribute to point to different container specific python interpreters. This enables BP authors to use any version of Ansible on the Subutai Platform. 
+
 <!--
 PARENT_PATH: /Guides
 ORIGIN: github
