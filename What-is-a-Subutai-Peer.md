@@ -8,7 +8,7 @@ A Subutai Peer **MUST** run at least one very special container called the manag
 Resource Hosts
 --------------
 
-Subutai Peers are composed of one or more physical or virtual machines. Let's just say machine from now on. These machines provide the resources that are shared or rented out to cloud, [Subutai Environment](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Environment%3F), owners by the peer. These machines **MUST** run the [Subutai Snap](https://github.com/subutai-blueprints/hackathon/wiki/What-is-the-Subutai-Snap%3F) to be added to the Subutai Peer. Once added they augment the resources of the peer.
+Subutai Peers are composed of one or more physical or virtual machines. Let's just say machine from now on. These machines provide the resources that are shared or rented out to cloud, [Subutai Environment](https://github.com/subutai-blueprints/hackathon/wiki/What-is-a-Subutai-Environment), owners by the peer. These machines **MUST** run the [Subutai Snap](https://github.com/subutai-blueprints/hackathon/wiki/What-is-the-Subutai-Snap) to be added to the Subutai Peer. Once added they augment the resources of the peer.
 
 <!--
 PARENT_PATH: /FAQ
