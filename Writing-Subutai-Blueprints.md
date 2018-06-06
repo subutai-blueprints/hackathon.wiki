@@ -103,7 +103,7 @@ Things start to get interesting in the `containers` array of JSON objects. These
 | Attribute      | Value Type | Description                                                      |
 | -------------- | ---------- | ---------------------------------------------------------------- | 
 | `hostname`     | String     | the name of the container host in the environment                |
-| `template`     | String     | the template to use from the template repository                 |
+| `template`     | String     | the template to use from the template repository, possible formats: template, template:owner, template:owner:version                  |
 | `peer-criteria`| String     | reference to the peer selection criteria section                 |
 | `size`         | Enum       | [the container size: TINY, MEDIUM, SMALL, LARGE, HUGE](https://github.com/subutai-blueprints/hackathon/wiki/What-is-%22GoodWill%22%3F#container-sizes)|
 
