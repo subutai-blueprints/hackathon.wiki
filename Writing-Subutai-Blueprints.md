@@ -127,6 +127,15 @@ Everything pretty much makes sense except perhaps this peer-criteria reference. 
 
 Using these and other parameters blueprint authors specify some basic environmental recommendations for the application's infrastructure stack to operate properly. The container infrastructure is then installed on the peers selected by blueprint users.
 
+### Peer Layout
+It is a pointer into the next JSON object array of peer selection layouts. Layouts are used to create a customized cluster with total number of peers for the cluster as well as the number of containers on each peer.
+
+| Attribute      | Value Type | Description                                                      |
+| -------------- | ---------- | ---------------------------------------------------------------- | 
+| name           | String     | the name of the peer-layouts to reference it.                    |
+| peer-count     | Integer    | the number of peers that required for the cluster creation.      |
+| container-per-peer | Integer | the number of containers that required to exist at each peer    |
+
 <p>
 <img align="right" height="400" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
 </img>
