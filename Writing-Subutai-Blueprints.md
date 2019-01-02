@@ -401,6 +401,15 @@ Ansible uses Python 2 by default but you might have containers and blueprints us
 
 You can use this same `python-interpreter` attribute to point to different container specific python interpreters. This enables BP authors to use any version of Ansible on the Subutai Platform. 
 
+### How to run playbook manually inside ansible container
+
+1) Leave Ansible conainer in Blueprint Wizard
+2) SSH into ansible container 
+3) Run playbook 
+```
+cp /root/{repo-name}/; ansible-playbook site.yml  -i /etc/ansible/{repo-name}.hosts  --extra-vars "@extra-vars.json"
+```
+
 <!--
 PARENT_PATH: /Guides
 ORIGIN: github
