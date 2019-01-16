@@ -136,6 +136,71 @@ It is a pointer into the next JSON object array of peer selection layouts. Layou
 | peer-count     | Integer    | the number of peers that required for the cluster creation.      |
 | container-per-peer | Integer | the number of containers that required to exist at each peer    |
 
+```json
+{
+  "name": "${environmentName}",
+  "description": "test",
+  "version": "1.0.0",
+  "author": "https://github.com/absidish",
+  "containers": [
+    {
+      "hostname": "db",
+      "template": "debian-stretch",
+      "peer-criteria": "gr1",
+      "size": "TINY",
+      "peer-layout": "d1"
+    },
+    {
+      "hostname": "web",
+      "template": "debian-stretch",
+      "peer-criteria": "gr1",
+      "size": "TINY",
+      "peer-layout": "d1"
+    }
+  ],
+  "peer-layouts": [
+    {
+      "name": "d1",
+      "peer-count": "3",
+      "container-per-peer": "1"
+    }
+  ],
+  "peer-criteria": [
+    {
+      "name": "gr1"
+    }
+  ],
+  "ansible-configuration": {
+    "source-url": "https://github.com/absidish/cluster-app1/archive/master.zip",
+    "ansible-playbook": "main.yml",
+    "extra-vars": [
+    ],
+    "groups": [
+      {
+        "name": "monitoring_servers",
+        "hostnames": [
+          "db"
+        ]
+      },
+      {
+        "name": "web_servers",
+        "hostnames": [
+          "web"
+        ]
+      }
+    ]
+  },
+  "user-variables": {
+    "environmentName": {
+      "description": "Enter the environment name",
+      "type": "string",
+      "default": "cluster",
+      "validation": "[a-zA-Z0-9]+"
+    }
+  }
+}
+```
+
 <p>
 <img align="right" height="400" src="https://github.com/subutai-blueprints/hackathon/wiki/images/github_projects.png">
 </img>
